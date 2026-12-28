@@ -53,7 +53,7 @@ lastSelectedId persistence, closes the tab (SCI_SETSAVEPOINT +
 IDM_FILE_CLOSE) and verifies auto-removal in both the outline and the
 flushed state.json, then hides the panel via the menu toggle.
 
-## Expected PASS list (17)
+## Expected PASS list (20) — validated 2026-12-28, ALL PASS (20 pass, 0 fail)
 
 - 2 menu items present (2)
 - state.json present after READY + purge trio: "new 999" gone, vtg-a kept,
